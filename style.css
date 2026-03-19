@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+   
+    font-family: Arial, sans-serif;
+    color: #fff;
+
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.85)),
+                url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 15px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #ff9933;
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+/* Section Card */
+.section {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* Titles */
+h2 {
+    color: #ffcc70;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+h3 {
+    margin-top: 10px;
+    color: #ffa500;
+    font-size: 16px;
+}
+
+/* Text */
+p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 5px;
+}
+
+/* Divider */
+hr {
+    border: 1px solid #ff9933;
+    margin: 15px 0;
+}
+
+/* 📱 Mobile Background Fix */
+@media (max-width: 600px) {
+    body {
+        background-position: top;   /* वरून image दिसेल */
+        background-attachment: scroll; /* mobile lag avoid */
+    }
+}
